@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Default test Test Execution Started]]>
+    </line>
+    <line>
+      <![CDATA[loginAsValidUser Test Started]]>
+    </line>
+    <line>
+      <![CDATA[Test Case : Pass]]>
+    </line>
+    <line>
+      <![CDATA[loginAsValidUser Test Passed]]>
+    </line>
+    <line>
+      <![CDATA[testMethod Test Started]]>
+    </line>
+    <line>
+      <![CDATA[testMethod Test Passed]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-12-14T08:30:23 IST" name="Default suite" finished-at="2026-12-14T08:30:42 IST" duration-ms="18961">
+    <groups>
+      <group name="Smoke">
+        <method signature="LoginTest.loginAsValidUser()[pri:0, instance:com.demowebshob.login.LoginTest@1aa7ecca]" name="loginAsValidUser" class="com.demowebshob.login.LoginTest"/>
+      </group> <!-- Smoke -->
+    </groups>
+    <test started-at="2026-12-14T08:30:23 IST" name="Default test" finished-at="2026-12-14T08:30:42 IST" duration-ms="18961">
+      <class name="com.demowebshob.login.LoginTest">
+        <test-method is-config="true" signature="cofigBeforeSuite()[pri:0, instance:com.demowebshob.login.LoginTest@1aa7ecca]" started-at="2026-12-14T08:30:23 IST" name="cofigBeforeSuite" finished-at="2026-12-14T08:30:23 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigBeforeSuite -->
+        <test-method is-config="true" signature="cofigBeforeTest()[pri:0, instance:com.demowebshob.login.LoginTest@1aa7ecca]" started-at="2026-12-14T08:30:23 IST" name="cofigBeforeTest" finished-at="2026-12-14T08:30:23 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigBeforeTest -->
+        <test-method is-config="true" signature="cofigBeforeClass()[pri:0, instance:com.demowebshob.login.LoginTest@1aa7ecca]" started-at="2026-12-14T08:30:23 IST" name="cofigBeforeClass" finished-at="2026-12-14T08:30:23 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigBeforeClass -->
+        <test-method is-config="true" signature="cofigBeforeMethod()[pri:0, instance:com.demowebshob.login.LoginTest@1aa7ecca]" started-at="2026-12-14T08:30:23 IST" name="cofigBeforeMethod" finished-at="2026-12-14T08:30:31 IST" duration-ms="7479" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigBeforeMethod -->
+        <test-method signature="loginAsValidUser()[pri:0, instance:com.demowebshob.login.LoginTest@1aa7ecca]" started-at="2026-12-14T08:30:31 IST" name="loginAsValidUser" finished-at="2026-12-14T08:30:35 IST" duration-ms="4216" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[loginAsValidUser Test Started]]>
+            </line>
+            <line>
+              <![CDATA[Test Case : Pass]]>
+            </line>
+            <line>
+              <![CDATA[loginAsValidUser Test Passed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- loginAsValidUser -->
+        <test-method is-config="true" signature="cofigAfterMethod()[pri:0, instance:com.demowebshob.login.LoginTest@1aa7ecca]" started-at="2026-12-14T08:30:35 IST" name="cofigAfterMethod" finished-at="2026-12-14T08:30:35 IST" duration-ms="336" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigAfterMethod -->
+        <test-method is-config="true" signature="cofigBeforeMethod()[pri:0, instance:com.demowebshob.login.LoginTest@1aa7ecca]" started-at="2026-12-14T08:30:35 IST" name="cofigBeforeMethod" finished-at="2026-12-14T08:30:42 IST" duration-ms="6652" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigBeforeMethod -->
+        <test-method signature="testMethod()[pri:0, instance:com.demowebshob.login.LoginTest@1aa7ecca]" started-at="2026-12-14T08:30:42 IST" name="testMethod" finished-at="2026-12-14T08:30:42 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[testMethod Test Started]]>
+            </line>
+            <line>
+              <![CDATA[testMethod Test Passed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testMethod -->
+        <test-method is-config="true" signature="cofigAfterMethod()[pri:0, instance:com.demowebshob.login.LoginTest@1aa7ecca]" started-at="2026-12-14T08:30:42 IST" name="cofigAfterMethod" finished-at="2026-12-14T08:30:42 IST" duration-ms="209" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigAfterMethod -->
+        <test-method is-config="true" signature="cofigAfterClass()[pri:0, instance:com.demowebshob.login.LoginTest@1aa7ecca]" started-at="2026-12-14T08:30:42 IST" name="cofigAfterClass" finished-at="2026-12-14T08:30:42 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigAfterClass -->
+        <test-method is-config="true" signature="cofigAfterTest()[pri:0, instance:com.demowebshob.login.LoginTest@1aa7ecca]" started-at="2026-12-14T08:30:42 IST" name="cofigAfterTest" finished-at="2026-12-14T08:30:42 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigAfterTest -->
+        <test-method is-config="true" signature="cofigAfterSuite()[pri:0, instance:com.demowebshob.login.LoginTest@1aa7ecca]" started-at="2026-12-14T08:30:42 IST" name="cofigAfterSuite" finished-at="2026-12-14T08:30:42 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigAfterSuite -->
+      </class> <!-- com.demowebshob.login.LoginTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
